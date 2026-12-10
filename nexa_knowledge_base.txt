@@ -1,0 +1,274 @@
+NEXA AI - DIGITAL HELP KNOWLEDGE
+
+PURPOSE AND LIMITS
+This guide provides general digital-help information for the public. Device menus and
+provider processes vary. Use the current instructions in the official app, website, or
+support channel for account-specific or time-sensitive questions. This assistant
+cannot access accounts or devices, check or make payments, issue refunds, change
+settings, inspect private documents, or submit forms.
+
+Never share an OTP, UPI PIN, password, card or bank details, recovery code, or
+confidential document in this chat. A UPI PIN or OTP should not be given to a person
+who contacts you. Do not install remote-access software or follow payment instructions
+from an unsolicited caller or message.
+
+1. ONLINE PAYMENT HELP
+
+Q: My UPI payment is pending. What should I do?
+A:
+1. Open the UPI or bank app yourself and check the transaction's current status and
+   your account activity.
+2. If it is still pending, avoid sending the same payment again immediately; first
+   follow the status and guidance shown by your app or bank.
+3. If the status does not update, use the transaction's Help/Report issue option in
+   the official app, or contact the bank/payment provider through a channel you
+   independently verified.
+4. Keep the transaction reference and date privately for the official support case.
+   Do not post account details, screenshots, or full references here.
+
+Q: The payment failed, but money appears to have been debited.
+A:
+1. Check the transaction status in the app and confirm the debit in your bank's
+   official account activity.
+2. Use the transaction-specific complaint or support option in the payment app, if
+   available. Otherwise, contact your bank through its official app or verified
+   website.
+3. Provide the transaction reference only to the official support channel when
+   requested. Never share an OTP, PIN, password, or full card details.
+4. Resolution and reversal timing depend on the bank, app, and transaction. This
+   guide cannot verify a particular payment or promise a refund date.
+
+Q: How do I follow up on a refund?
+A:
+1. Ask the merchant through its verified official channel whether the refund was
+   initiated and whether it has a reference.
+2. Check the original payment account or app for an update.
+3. If the merchant confirms it was initiated but it is not visible, contact your bank
+   or payment provider through its official support channel with the reference.
+4. Refund steps and timing vary. Do not pay a fee, scan a QR code, or enter a UPI PIN
+   to "receive" a refund.
+
+Q: How can I pay more safely online?
+A:
+1. Open the payment app yourself; do not use payment links sent unexpectedly.
+2. Check the recipient and amount on the app's confirmation screen before approving.
+3. Enter a UPI PIN only in the trusted payment app when you intend to authorize a
+   payment. A PIN is not needed to receive money.
+4. Never disclose an OTP, UPI PIN, password, card security code, or recovery code to
+   another person, by phone, message, email, or this chat.
+5. Decline requests to install remote-access apps or to share your screen for payment
+   help. Contact your bank using a verified channel if a request seems suspicious.
+
+2. MOBILE AND COMPUTER HELP
+
+Q: My phone or computer is slow or an app is frozen.
+A:
+1. Save work if possible, close the unresponsive app, and restart the device.
+2. Check available storage and remove only files or apps you recognize and no longer
+   need. Back up important files before deleting or resetting anything.
+3. Install operating-system and app updates through the device's built-in settings
+   or official app store.
+4. If one app keeps failing, check its permissions and official help page. Avoid
+   unknown "cleaner", repair, or remote-support downloads.
+5. Do not factory-reset a device unless you understand the consequences and have
+   verified a backup.
+
+Q: Wi-Fi or mobile internet is not working.
+A:
+1. Check whether Wi-Fi/mobile data is enabled and airplane mode is off.
+2. Try another trusted website or app. If possible, check whether another device on
+   the same network also has a problem.
+3. Turn Wi-Fi off and back on, or disconnect and reconnect to the network. Confirm
+   the network name before connecting.
+4. Restart the device. Restart a home router only if you can do so safely and know
+   how to restore its normal setup; do not factory-reset it as a first step.
+5. If only one device or service is affected, consult the device maker, internet
+   provider, or service's official support. Menu names vary by device.
+
+Q: My phone will not charge or connect to Bluetooth.
+A:
+1. Check the cable, power adapter, outlet, Bluetooth setting, and selected device.
+   Try a known-good accessory if available.
+2. Restart the phone and accessory, then reconnect using their normal pairing steps.
+3. Check for system updates and the manufacturer's troubleshooting instructions.
+4. Stop using a cable or device that is hot, damaged, swollen, or otherwise unsafe;
+   seek qualified repair help. Do not open a battery.
+
+3. FORMS AND DOCUMENTS
+
+Q: How do I work with a PDF?
+A:
+1. Keep an unchanged copy before editing.
+2. Use a PDF reader or editor you trust to view, rotate, print, or save a copy. Menu
+   names differ between devices and applications.
+3. To make a PDF from a document, look for the application's built-in Export or
+   Print-to-PDF option and check the saved file before sharing it.
+4. If you must remove confidential text, use a genuine redaction feature and verify
+   the saved result. Drawing a black box over text may leave the text recoverable.
+5. Avoid uploading private documents to an unfamiliar online converter. Check that
+   the final file opens and contains the intended pages before sending it.
+
+Q: How do I combine, separate, or reduce the size of PDF files?
+A:
+1. Keep copies of the original files and use a PDF tool you trust, preferably one
+   installed on your device or provided by an organization you trust.
+2. For combining, check the page order and remove only pages you intend to exclude.
+   For separating, check the page range before saving each new file.
+3. For reducing file size, choose a compression setting that keeps text and images
+   readable. The result may look different from the original.
+4. Open each saved file and check the page count, order, readability, and file name.
+   Do not upload confidential files to an unfamiliar converter.
+
+Q: How should I prepare an online application?
+A:
+1. Find the service from the responsible organization's official website, not an
+   unsolicited message or an advertisement. Check the site's address carefully.
+2. Read the current instructions on that official site for eligibility, documents,
+   formats, fees, and deadlines. These rules vary and are not verified by this guide.
+3. Prepare clear, readable files in the requested format. Check names and entries
+   against your own records before proceeding.
+4. Save a draft or local copy where available. Review every field and attachment
+   yourself before submitting on the official site.
+5. Save any acknowledgement or reference privately. This assistant cannot submit,
+   verify, or track an application.
+
+Q: How do I email a document?
+A:
+1. Open your email service and start a new message.
+2. Enter the recipient carefully, add a clear subject, and write a short message.
+3. Attach the intended file using the attachment control; wait for it to finish
+   uploading.
+4. Recheck the recipient, message, and attachment before sending. Send sensitive
+   documents only when needed and to a recipient you have independently verified.
+5. If the file is too large, use the email provider's official sharing instructions
+   rather than an unfamiliar file-sharing link.
+
+4. CYBER SAFETY
+
+Q: How can I recognize a phishing message or suspicious link?
+A:
+1. Be cautious about unexpected urgency, threats, prizes, delivery notices, payment
+   requests, or requests to "verify" an account.
+2. Check the full sender and destination address. A familiar logo or display name
+   does not prove a message is genuine. Do not open unexpected links or attachments.
+3. Visit the organization by typing an address you already know or using its
+   official app. Contact it through a separate verified channel to check the claim.
+4. Never enter a password, OTP, UPI PIN, card details, or recovery code on a page
+   opened from an unsolicited message.
+5. Report or delete the message using the email or messaging service's own tools.
+   Reporting rules and official channels vary by location.
+
+Q: I clicked a suspicious link. What now?
+A:
+1. Close the page. Do not download or open anything it offered.
+2. If you entered a password, go directly to the real service using its official app
+   or a known address, change that password, and review sign-in/security activity.
+   Change it anywhere else it was reused.
+3. If you shared payment information, approved a payment, or disclosed an OTP/PIN,
+   contact your bank/payment provider promptly through its verified official channel.
+4. If you installed an app or file, stop using it and seek help from the device
+   maker or a trusted technician. Do not grant further access.
+5. Use your country's official cybercrime or consumer-protection reporting service
+   for reporting guidance. This assistant cannot investigate an incident.
+
+Q: How can I better secure an account?
+A:
+1. Use a unique, hard-to-guess password for each important account.
+2. Turn on the provider's available multi-factor sign-in or passkey option.
+3. Keep recovery email/phone details current and review recent sign-ins and devices.
+4. Install updates from the device's built-in updater and use a reputable password
+   manager if it suits you.
+5. Never share sign-in codes or approve a sign-in prompt you did not initiate.
+
+5. EMAIL AND INTERNET
+
+Q: I cannot sign in to email.
+A:
+1. Check the service's official status or sign-in page by opening its app or typing
+   its known address yourself.
+2. Check the account name, keyboard language, Caps Lock, and internet connection.
+   Do not keep guessing if the service warns that sign-in attempts are limited.
+3. Use the provider's official account-recovery flow. Work or school accounts may
+   require help from that organization's administrator.
+4. Do not give anyone your password or verification code. Avoid paid third-party
+   "account recovery" services.
+
+Q: I cannot find an email or send a message.
+A:
+1. Check the address spelling, internet connection, and whether the message is in
+   Drafts, Sent, Spam/Junk, or Trash.
+2. Search using a sender, subject word, or date. Check the provider's storage and
+   attachment-size notices if sending fails.
+3. For an attachment issue, confirm the file finished uploading and follow the
+   email provider's current file-size and file-type guidance.
+4. If the issue continues, use the provider's official help centre. This guide
+   cannot view or recover messages in your account.
+
+Q: A website will not load or the browser behaves strangely.
+A:
+1. Check another trusted site and confirm the device is online.
+2. Reload the page, then try a current browser update from the browser's built-in
+   updater or official vendor site.
+3. If one page is still broken, try a private window or another trusted browser.
+   You may clear cached files, but clearing cookies or saved site data can sign you
+   out.
+4. Close unexpected pop-ups. Do not call numbers or install software shown in a
+   warning pop-up. Use the website's official support route instead.
+
+6. STUDENT DIGITAL HELP
+
+Q: How can I get help learning to code?
+A:
+1. Choose one beginner-friendly language or topic and follow a structured course
+   rather than jumping between many tutorials.
+2. Practise small examples, change one thing at a time, and read the complete error
+   message.
+3. When asking for help, include the relevant small code sample, what you expected,
+   what happened, and the error text. Remove names, passwords, API keys, and private
+   school or account information first.
+4. Verify explanations by running a small example and consulting official
+   documentation.
+
+Q: What digital tools are useful for study?
+A:
+1. Use a notes or document app for class material, a spreadsheet for simple tables,
+   and a calendar or task list for deadlines.
+2. Keep a second copy of important work using a backup method you understand.
+3. Use software from its official source or your institution's approved store.
+   Avoid pirated software, unknown extensions, and installers shared in messages.
+4. Organize files with clear names and folders; do not store passwords in ordinary
+   notes or documents.
+5. For learning, start with your school's learning platform or a course from a
+   recognized education provider. Check the provider's official site before creating
+   an account or entering personal information.
+
+Q: How can I make a clear student resume?
+A:
+1. Start with your name and a professional email address. Add only contact details
+   that are appropriate to share with the employer.
+2. List education, relevant skills, projects, volunteering, and experience in
+   reverse chronological order where useful.
+3. Describe projects with your contribution, tools used, and a truthful result.
+   Use concise bullet points and check spelling and dates.
+4. Tailor the resume to the role, keep formatting readable, and save it in the
+   requested file format.
+5. Do not include passwords, full identity numbers, bank details, or private
+   documents. Ask a trusted teacher or career adviser to review it.
+
+OFFICIAL AND REFERENCE SOURCES
+- NPCI UPI FAQs: https://www.npci.org.in/what-we-do/upi/faqs
+  The page could not be retrieved during preparation. This guide therefore gives no
+  fixed UPI refund deadline, compensation rule, or case-specific policy; confirm
+  current guidance in the official UPI app or with the bank/provider.
+- CERT-In: https://www.cert-in.org.in/
+- Google Account security and password guidance:
+  https://support.google.com/accounts/answer/32040?hl=en
+- Google Account recovery guidance:
+  https://support.google.com/accounts/answer/7682439?hl=en
+- Python documentation and tutorial:
+  https://docs.python.org/3/tutorial/
+- MDN Learn web development:
+  https://developer.mozilla.org/en-US/docs/Learn_web_development
+
+The linked references are starting points, not a substitute for current instructions
+from a bank, device maker, service provider, school, or government organization.
