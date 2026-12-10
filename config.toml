@@ -1,8 +1,0 @@
-[theme]
-base = "dark"
-primaryColor = "#674FE0"
-backgroundColor = "#0B1020"
-secondaryBackgroundColor = "#151C32"
-textColor = "#F4F6FF"
-linkColor = "#91EBDD"
-font = "sans serif"
