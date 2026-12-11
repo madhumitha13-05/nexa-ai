@@ -1,13 +1,17 @@
-from dotenv import load_dotenv
+from pathlib import Path
+
 from groq import Groq
-import os
 
-# Load API key
-load_dotenv()
+from nexa_config import MissingApiKeyError, get_api_key
 
-api_key = os.getenv("GROQ_API_KEY")
+try:
+    api_key = get_api_key(
+        "GROQ_API_KEY",
+        dotenv_path=Path(__file__).with_name(".env"),
+    )
+except MissingApiKeyError as error:
+    raise SystemExit(str(error)) from None
 
-# Connect to Groq
 client = Groq(api_key=api_key)
 
 # Create chatbot

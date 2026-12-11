@@ -11,8 +11,10 @@ run_faq_chat(
     faq_filename="nexa_knowledge_base.txt",
     disclaimer=(
         "General digital guidance only. Never enter OTPs, UPI PINs, passwords, card or "
-        "bank details, account recovery codes, or confidential documents. Your question "
-        "and the FAQ text are sent to Groq to generate a reply."
+        "bank details, account recovery codes, or confidential documents. General "
+        "questions and the FAQ text may be sent to Groq. Questions about current "
+        "information are sent to Tavily for web search, and relevant search results "
+        "may be sent to Groq to prepare a summary."
     ),
     input_placeholder="Ask a digital-help question",
     domain_instructions=(
